@@ -1,0 +1,106 @@
+/* Liti Booking — vendégoldali foglalási felület */
+
+.litibl { --litibl: #0a7c5c; max-width: 980px; margin: 0 auto; font-size: 16px; }
+.litibl *, .litibl *::before, .litibl *::after { box-sizing: border-box; }
+
+/* Kereső */
+.litibl-search { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end; background: #fff; border: 1px solid #e2eae6; border-radius: 16px; padding: 18px 20px; box-shadow: 0 8px 28px rgba(15, 50, 40, .07); }
+.litibl-field { display: flex; flex-direction: column; gap: 4px; flex: 1 1 150px; }
+.litibl-field--s { flex: 0 1 90px; }
+.litibl-field label { font-size: 13px; font-weight: 600; color: #44554f; }
+.litibl-field input, .litibl-field select, .litibl-field textarea { border: 1px solid #cfdad5; border-radius: 10px; padding: 10px 12px; font-size: 15px; font-family: inherit; width: 100%; background: #fff; }
+.litibl-field input:focus, .litibl-field select:focus, .litibl-field textarea:focus { outline: 2px solid var(--litibl); outline-offset: 1px; border-color: var(--litibl); }
+
+.litibl-btn { background: var(--litibl); color: #fff; border: 0; border-radius: 999px; padding: 12px 26px; font-size: 15.5px; font-weight: 700; cursor: pointer; transition: filter .15s; }
+.litibl-btn:hover { filter: brightness(1.1); }
+.litibl-btn[disabled] { opacity: .6; cursor: wait; }
+
+.litibl-ages { display: flex; gap: 10px; flex-wrap: wrap; width: 100%; }
+.litibl-ages .litibl-field { flex: 0 1 110px; }
+
+/* Ajánlatok */
+.litibl-results { margin-top: 22px; display: grid; gap: 14px; }
+.litibl-offer { display: flex; gap: 16px; background: #fff; border: 1px solid #e2eae6; border-radius: 16px; padding: 16px; align-items: center; flex-wrap: wrap; position: relative; }
+.litibl-offer--best { border-color: var(--litibl); box-shadow: 0 0 0 1px var(--litibl); }
+.litibl-offer__img { width: 150px; height: 105px; border-radius: 12px; object-fit: cover; background: #eef3f1; flex: 0 0 auto; }
+.litibl-offer__body { flex: 1 1 240px; }
+.litibl-offer__body h3 { margin: 0 0 4px; font-size: 18px; }
+.litibl-offer__meta { color: #5c6f69; font-size: 13.5px; margin-bottom: 6px; }
+.litibl-offer__desc { font-size: 14px; color: #3a4a44; margin: 0; }
+.litibl-offer__price { text-align: right; flex: 0 0 auto; min-width: 160px; }
+.litibl-offer__total { font-size: 21px; font-weight: 800; color: #17241f; }
+.litibl-offer__night { font-size: 12.5px; color: #5c6f69; }
+.litibl-offer__deposit { font-size: 12.5px; color: var(--litibl); }
+.litibl-offer__badge { position: absolute; top: -10px; left: 16px; background: var(--litibl); color: #fff; font-size: 11.5px; font-weight: 700; border-radius: 999px; padding: 3px 12px; }
+.litibl-offer__left { font-size: 12px; color: #b35b00; font-weight: 600; }
+.litibl-offer .litibl-btn { padding: 10px 22px; }
+.litibl-noresult { background: #fff8ec; border: 1px solid #eedcb8; border-radius: 12px; padding: 14px 18px; }
+
+/* Pénztár */
+.litibl-checkout { margin-top: 22px; }
+.litibl-back { background: none; border: 0; color: var(--litibl); cursor: pointer; font-size: 14px; padding: 0 0 12px; }
+.litibl-co-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 18px; align-items: start; }
+@media (max-width: 760px) { .litibl-co-grid { grid-template-columns: 1fr; } }
+.litibl-form { background: #fff; border: 1px solid #e2eae6; border-radius: 16px; padding: 20px 22px; }
+.litibl-form h3 { margin: 0 0 12px; font-size: 17px; }
+.litibl-row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 560px) { .litibl-row2 { grid-template-columns: 1fr; } }
+.litibl-check { display: block; margin: 8px 0; font-size: 14px; }
+.litibl-hp { position: absolute !important; left: -9999px !important; }
+.litibl-book-btn { width: 100%; margin-top: 12px; }
+.litibl-form-msg { margin-top: 10px; color: #b32d2e; font-size: 14px; min-height: 20px; }
+
+.litibl-extras { margin: 14px 0; }
+.litibl-extra { display: flex; align-items: center; gap: 10px; border: 1px solid #e2eae6; border-radius: 12px; padding: 10px 14px; margin: 8px 0; }
+.litibl-extra__body { flex: 1; }
+.litibl-extra__body strong { font-size: 14.5px; }
+.litibl-extra__body small { display: block; color: #5c6f69; }
+.litibl-extra__price { font-weight: 700; font-size: 14px; white-space: nowrap; }
+.litibl-extra input[type=number] { width: 62px; border: 1px solid #cfdad5; border-radius: 8px; padding: 6px; }
+
+.litibl-coupon-wrap { display: flex; gap: 8px; }
+.litibl-coupon-apply { background: #eef5f2; border: 1px solid #cfdad5; border-radius: 10px; padding: 0 16px; cursor: pointer; font-weight: 600; }
+.litibl-coupon-msg { font-size: 13px; min-height: 18px; margin-top: 4px; }
+.litibl-coupon-msg.ok { color: var(--litibl); }
+.litibl-coupon-msg.err { color: #b32d2e; }
+
+/* Összegzés */
+.litibl-summary { background: #f6faf8; border: 1px solid #dcebe4; border-radius: 16px; padding: 20px 22px; position: sticky; top: 20px; }
+.litibl-summary h3 { margin: 0 0 6px; font-size: 17px; }
+.litibl-summary .litibl-sum-meta { color: #5c6f69; font-size: 13.5px; margin-bottom: 12px; }
+.litibl-sum-rows { width: 100%; border-collapse: collapse; font-size: 14px; }
+.litibl-sum-rows td { padding: 6px 0; border-bottom: 1px solid #e4efe9; vertical-align: top; }
+.litibl-sum-rows td:last-child { text-align: right; white-space: nowrap; font-weight: 600; }
+.litibl-sum-total td { border-top: 2px solid #cfe0d7; border-bottom: 0; font-size: 17px; font-weight: 800; padding-top: 10px; }
+.litibl-sum-deposit { color: var(--litibl); font-size: 13.5px; margin-top: 8px; }
+
+/* Siker */
+.litibl-success { margin-top: 22px; background: #fff; border: 2px solid var(--litibl); border-radius: 18px; padding: 28px 30px; }
+.litibl-success h2 { margin: 0 0 6px; }
+.litibl-success .code { font-family: monospace; background: #f0f7f4; border-radius: 8px; padding: 3px 10px; font-size: 17px; }
+.litibl-success .bank { background: #f6faf8; border: 1px solid #dcebe4; border-radius: 12px; padding: 12px 16px; margin: 14px 0; }
+.litibl-success a.portal { display: inline-block; margin-top: 8px; color: var(--litibl); font-weight: 700; }
+
+/* Elérhetőségi naptár widget */
+.litibl-cal { max-width: 420px; background: #fff; border: 1px solid #e2eae6; border-radius: 16px; padding: 16px; }
+.litibl-cal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.litibl-cal-head strong { font-size: 15px; }
+.litibl-cal-head button { background: #eef5f2; border: 0; border-radius: 8px; width: 32px; height: 32px; cursor: pointer; font-size: 15px; }
+.litibl-cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.litibl-cal-grid .dow { text-align: center; font-size: 11px; color: #5c6f69; font-weight: 700; padding: 4px 0; }
+.litibl-cal-cell { aspect-ratio: 1; display: flex; align-items: center; justify-content: center; border-radius: 8px; font-size: 13px; }
+.litibl-cal-cell.free { background: #e8f6ee; color: #14523c; }
+.litibl-cal-cell.partial { background: #fdf3dd; color: #7a5b12; }
+.litibl-cal-cell.full { background: #fbe9e9; color: #8a2424; text-decoration: line-through; }
+.litibl-cal-cell.past { background: #f2f4f3; color: #b3bcb8; }
+.litibl-cal-legendf { display: flex; gap: 12px; margin-top: 10px; font-size: 11.5px; color: #5c6f69; }
+.litibl-cal-legendf i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; margin-right: 4px; }
+.litibl-form h3 { margin: 22px 0 10px; }
+.litibl-company[hidden] { display: none; }
+.litibl-payment-methods { display: grid; gap: 6px; margin-bottom: 8px; }
+.litibl-check a { color: var(--litibl); text-decoration: underline; }
+.litibl-credit { margin: 14px 0 0; font-size: 12.5px; color: #6b7280; text-align: right; }
+.litibl-credit a { color: inherit; }
+
+/* A hidden attribútum mindig rejtsen: a display-t beállító osztályok különben felülírnák. */
+.litibl [hidden] { display: none !important; }

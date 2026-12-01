@@ -1,0 +1,26 @@
+/* Liti Booking Lite – vendégportál (önálló oldal). A fő szín a --c változóban érkezik (wp_add_inline_style). */
+:root{--c:#0a7c5c}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#f2f6f4;color:#1e2b27;line-height:1.6;padding:20px 14px 60px}
+.lp-wrap{max-width:860px;margin:0 auto}
+.lp-head{display:flex;align-items:center;gap:12px;margin:10px 0 22px}
+.lp-head .dot{width:12px;height:12px;border-radius:50%;background:var(--c)}
+h1{font-size:24px}
+h2{font-size:17px;margin-bottom:12px}
+h3{font-size:15px;margin:14px 0 6px}
+.lp-status{margin-bottom:16px}
+.litibl-badge{display:inline-block;padding:4px 14px;border-radius:999px;font-weight:600;font-size:14px}
+.lp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-bottom:16px}
+.lp-card{background:#fff;border:1px solid #dfe9e5;border-radius:14px;padding:20px 22px;margin-bottom:16px}
+.lp-card table{width:100%;border-collapse:collapse}
+.lp-card td{padding:7px 0;border-bottom:1px solid #eef4f1;vertical-align:top;font-size:14.5px}
+.lp-card td:first-child{color:#5c6f69;padding-right:14px;white-space:nowrap}
+.lp-num{text-align:right;white-space:nowrap}
+.lp-total td{font-weight:700;border-top:2px solid #dfe9e5}
+.lp-due td{color:var(--c)}
+.lp-bank{background:#f4faf7;border:1px solid #d9efe4;border-radius:10px;padding:12px 16px;margin-top:14px}
+.lp-cancel{margin-top:6px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.lp-cancel button{background:#fff;border:1px solid #c9a0a0;color:#a33;padding:9px 18px;border-radius:999px;cursor:pointer;font-size:14px}
+.lp-cancel button:hover{background:#fdf3f3}
+.lp-cancel span{color:#778781;font-size:12.5px;max-width:420px}
+a{color:var(--c)}
